@@ -1,0 +1,8 @@
+{
+  "description": "用药余量复诊预约问医生清单指标趋势过敏疫苗",
+  "entry": "client/dist/index.html",
+  "name": "健康复诊台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "health-followup"
+}

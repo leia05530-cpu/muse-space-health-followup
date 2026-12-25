@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "健康复诊台",
+  "version": "1.0.0",
+  "category": "健康",
+  "tags": [
+    "复诊提醒",
+    "用药管理",
+    "指标趋势",
+    "过敏疫苗"
+  ],
+  "summary": "用药余量复诊预约，问医生清单指标趋势",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
